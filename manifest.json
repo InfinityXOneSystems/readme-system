@@ -1,0 +1,17 @@
+{
+  "system_name": "readme-system",
+  "description": "Operating constitution with rehydrate, governance, system map, operations, security, taxonomy, indexing, todo, and evolution documentation.",
+  "version": "0.1.0",
+  "integrations": [
+    {
+      "name": "orchestrator-system",
+      "type": "control-plane"
+    }
+  ],
+  "documentation_files": [
+    "README.md"
+  ],
+  "implementation_files": [
+    "main.py"
+  ]
+}
